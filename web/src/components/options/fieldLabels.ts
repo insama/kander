@@ -67,6 +67,13 @@ export function resolveFieldLabel(field: Pick<OptionField, "id" | "target">): Fi
         descriptionKey: "web.opt_desc_extended_launch_timeouts",
         configKey: id,
       };
+    case "auto_close_session_on_done":
+      return {
+        known: true,
+        labelKey: "web.opt_lbl_auto_close_session_on_done",
+        descriptionKey: "web.opt_desc_auto_close_session_on_done",
+        configKey: id,
+      };
     case "executor_code_mode":
       return {
         known: true,
